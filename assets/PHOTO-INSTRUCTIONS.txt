@@ -1,0 +1,1 @@
+Replace this folder's me.jpg with your own photo. Keep the exact filename: me.jpg. The website already points to assets/me.jpg.
